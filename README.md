@@ -30,6 +30,13 @@ I enjoy building intelligent applications, exploring how AI agents work, and tur
 - AI Application Development
 - AI Agent Architectures & Systems
 
+### GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yuxintian01&days=30&height=235&hide_border=true&hide_title=true&grid=false&area=true&bg_color=0d1117&color=adbac7&line=79b8ff&point=add6ff&area_color=388bfd">
+  <img alt="Daily GitHub contributions over the past 30 days" width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yuxintian01&days=30&height=235&hide_border=true&hide_title=true&grid=false&area=true&bg_color=ffffff&color=54677a&line=2872bd&point=215a99&area_color=80baff">
+</picture>
+
 ---
 
 *Stay curious. Keep building.*
