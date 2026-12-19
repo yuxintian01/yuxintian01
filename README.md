@@ -1,4 +1,4 @@
-![Yuxin Tian — Learn. Build. Explore.](assets/london-banner.webp)
+# Hi, I'm Yuxin Tian 👋
 
 MSc Scientific and Data-Intensive Computing at [University College London](https://www.ucl.ac.uk/)  
 London, United Kingdom
